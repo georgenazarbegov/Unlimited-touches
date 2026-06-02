@@ -44,9 +44,9 @@ h1{
 .teqsti{
     position: fixed;
     top: 450px;
-    width: 900px;
+    width: 300px;
     left: 50%;
-    margin-left: -450px;
+    margin-left: -150px;
     text-align: center;
     line-height: 40px;
     font-size: 24px;
